@@ -1,64 +1,60 @@
-# 👋 Hi, I'm João Pedro Fuhr
+<p align="center"><img src="assets/banner.svg" alt="João Pedro Fuhr, Full-Stack Developer" width="100%"></p>
 
-Aspiring Full-Stack Developer, student, and building my career in tech.
+## 👋 About me
 
-Focused on Clean Architecture, best practices, and continuous learning.
-
-- 🎓 Currently working on my undergraduate thesis (TCC)
-- 💻 Building full-stack projects 
-- 📍 Maracaí - SP, Brazil
-
----
+- 🎓 Studying at Etec Pedro D'Arcádia and building my thesis (TCC): **App Saúde**
+- 🧱 Interested in Clean Architecture and best practices
+- 🎯 Looking for a **junior developer** position
+- 📍 Maracaí, SP, Brazil
 
 ## ⚒️ Stack
 
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Back-end**<br>
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 
----
+**Front-end**<br>
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Data & Tools**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 🚀 Featured Projects
 
-### 🏨 Hotel Management System
-Full-stack system built with Clean Architecture using Angular, NestJS, Prisma, and PostgreSQL.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🩺 App Saúde</h3>
+<p>My thesis (TCC): medical appointment scheduling for patients, doctors and front-desk staff. JWT in HttpOnly cookies, Google login, Flyway migrations.</p>
+<p><code>Angular · Spring Boot · PostgreSQL</code></p>
+<p><a href="https://github.com/joaopedrofuhr45-cmd/appSaudeFrontEnd">Front-end →</a> · <a href="https://github.com/joaopedrofuhr45-cmd/appSaudeBack">Back-end →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🏨 Hotel & Travel Platform</h3>
+<p>Hotels, flight tickets, banners and user authentication, with a layered back-end and Swagger docs.</p>
+<p><code>Angular · NestJS · Prisma · Docker</code></p>
+<p><a href="https://github.com/joaopedrofuhr45-cmd/Projeto-full-stack-Site-Hoteis">Repository →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💰 Expense Tracker</h3>
+<p>Records income and expenses, with a web interface and a documented REST API.</p>
+<p><code>Spring Boot · Thymeleaf · Swagger</code></p>
+<p><a href="https://github.com/joaopedrofuhr45-cmd/controle-de-gastos-full">Repository →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🎮 Game Library</h3>
+<p>Catalog to organize your games by category.</p>
+<p><code>Java 21 · Spring Boot · Thymeleaf</code></p>
+<p><a href="https://github.com/joaopedrofuhr45-cmd/bibliotecajogos">Repository →</a></p>
+</td>
+</tr>
+</table>
 
-- 🔗 **Repository:** [View Repository](https://github.com/joaopedrofuhr45-cmd/Projeto-full-stack-Site-Hoteis)
-
----
-
-### 🩺 App Saúde — Healthcare Application
-Healthcare application built with Angular on the frontend and Java/Spring Boot on the backend.
-
-- 🎨 **Frontend — Angular:** [View Repository](https://github.com/joaopedrofuhr45-cmd/appSaudeFrontEnd)
-- ⚙️ **Backend — Java / Spring Boot:** [View Repository](https://github.com/joaopedrofuhr45-cmd/appSaudeBack)
-
----
-
-### 💰 Expense Tracker
-Personal finance management application.
-
-- 💻 **Repository:** [View Repository](https://github.com/joaopedrofuhr45-cmd/controle-de-gastos-full)
-
----
-
-### 🎮 Game Library
-Application for managing and organizing a personal game catalog, built in Java.
-
-- ☕ **Repository — Java:** [View Repository](https://github.com/joaopedrofuhr45-cmd/bibliotecajogos)
-
----
----
 ## 📊 GitHub Stats
 
-![GitHub Streak](https://streak-stats.demolab.com?user=joaopedrofuhr45-cmd&theme=github-dark)
+<p align="center"><img src="https://streak-stats.demolab.com?user=joaopedrofuhr45-cmd&theme=github-dark" alt="GitHub streak"></p>
 
+## 🐍 Contributions
 
-## 🐍 My Contributions
-
-![GitHub Snake](https://raw.githubusercontent.com/joaopedrofuhr45-cmd/joaopedrofuhr45-cmd/output/github-contribution-grid-snake.svg)
+<p align="center"><img src="https://raw.githubusercontent.com/joaopedrofuhr45-cmd/joaopedrofuhr45-cmd/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%"></p>
