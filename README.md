@@ -2,21 +2,29 @@
 
 ## 👋 About me
 
+<img src="assets/code.svg" align="right" width="320" alt="Java-style card: JoaoPedro, Maracaí, Junior Dev, Java and TypeScript">
+
 - 🎓 Studying at Etec Pedro D'Arcádia and building my thesis (TCC): **App Saúde**
 - 🧱 Interested in Clean Architecture and best practices
 - 🎯 Looking for a **junior developer** position
 - 📍 Maracaí, SP, Brazil
 
+<br clear="right">
+
 ## ⚒️ Stack
 
-**Back-end**<br>
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-
-**Front-end**<br>
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Data & Tools**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<table align="center">
+<tr>
+<th>⚙️ Back-end</th>
+<th>🎨 Front-end</th>
+<th>🗄️ Data & Tools</th>
+</tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=java,spring,nestjs" alt="java, spring, nestjs"></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=angular,ts" alt="angular, ts"></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=postgres,prisma,docker,git" alt="postgres, prisma, docker, git"></td>
+</tr>
+</table>
 
 ## 🚀 Featured Projects
 
@@ -37,10 +45,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>💰 Expense Tracker</h3>
-<p>Records income and expenses, with a web interface and a documented REST API.</p>
-<p><code>Spring Boot · Thymeleaf · Swagger</code></p>
-<p><a href="https://github.com/joaopedrofuhr45-cmd/controle-de-gastos-full">Repository →</a></p>
+<h3>🛍️ MiniLoja</h3>
+<p>Clothing e-commerce: catalog with filters, cart, checkout, orders and an admin panel, with JWT and Google login.</p>
+<p><code>Angular · Spring Boot · Java 21 · PostgreSQL</code></p>
+<p><a href="https://github.com/joaopedrofuhr45-cmd/miniLojaFrontEnd">Front-end →</a> · <a href="https://github.com/joaopedrofuhr45-cmd/miniLojaBackEnd">Back-end →</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🎮 Game Library</h3>
