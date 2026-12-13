@@ -2,7 +2,7 @@
 
 ## 👋 About me
 
-<img src="assets/code.svg" align="right" width="320" alt="Java-style card: JoaoPedro, Maracaí, Junior Dev, Java and TypeScript">
+<img src="assets/code.svg" align="right" width="340" alt="Java-style card: JoaoPedro, Maracaí, Junior Dev, Java and TypeScript">
 
 - 🎓 Studying at Etec Pedro D'Arcádia and building my thesis (TCC): **App Saúde**
 - 🧱 Interested in Clean Architecture and best practices
