@@ -50,12 +50,6 @@
 <p><code>Angular · Spring Boot · Java 21 · PostgreSQL</code></p>
 <p><a href="https://github.com/joaopedrofuhr45-cmd/miniLojaFrontEnd">Front-end →</a> · <a href="https://github.com/joaopedrofuhr45-cmd/miniLojaBackEnd">Back-end →</a></p>
 </td>
-<td width="50%" valign="top">
-<h3>🎮 Game Library</h3>
-<p>Catalog to organize your games by category.</p>
-<p><code>Java 21 · Spring Boot · Thymeleaf</code></p>
-<p><a href="https://github.com/joaopedrofuhr45-cmd/bibliotecajogos">Repository →</a></p>
-</td>
 </tr>
 </table>
 
